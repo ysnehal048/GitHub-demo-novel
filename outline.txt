@@ -1,4 +1,6 @@
-
+==========
+OUTLINE
+==========
 
 Chapter 1: The Hare & the Tortoise changed.
 
@@ -17,3 +19,4 @@ Later, they race again. This time, the hare stays focused and wins fairly, while
 They become good friends and teach everyone that success comes from both talent and good character.
 
 New Moral: Talent wins races, but character wins respect.
+
